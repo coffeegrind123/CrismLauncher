@@ -39,12 +39,12 @@
 
 | Platform | Download |
 |----------|----------|
-| **Windows x64** | [CrismLauncher-Windows-MinGW-w64-Portable-12.0.76.zip](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Windows-MinGW-w64-Portable-12.0.76.zip)<br/>[CrismLauncher-Windows-MinGW-w64-Setup-12.0.76.exe](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Windows-MinGW-w64-Setup-12.0.76.exe) |
-| **Windows ARM64** | [CrismLauncher-Windows-MSVC-arm64-Portable-12.0.76.zip](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Windows-MSVC-arm64-Portable-12.0.76.zip)<br/>[CrismLauncher-Windows-MSVC-arm64-Setup-12.0.76.exe](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Windows-MSVC-arm64-Setup-12.0.76.exe) |
-| **macOS** | [CrismLauncher-macOS-12.0.76.dmg](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-macOS-12.0.76.dmg)<br/>[CrismLauncher-macOS-12.0.76.zip](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-macOS-12.0.76.zip) |
-| **Linux x86_64** | [CrismLauncher-Linux-Qt6-Portable-12.0.76.tar.gz](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Linux-Qt6-Portable-12.0.76.tar.gz)<br/>[CrismLauncher-Linux-x86_64.AppImage](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Linux-x86_64.AppImage) |
-| **Linux ARM64** | [CrismLauncher-Linux-aarch64-Qt6-Portable-12.0.76.tar.gz](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Linux-aarch64-Qt6-Portable-12.0.76.tar.gz)<br/>[CrismLauncher-Linux-aarch64.AppImage](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.76/CrismLauncher-Linux-aarch64.AppImage) |
+| **Windows x64** | [CrismLauncher-Windows-MinGW-w64-Portable-12.0.77.zip](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Windows-MinGW-w64-Portable-12.0.77.zip)<br/>[CrismLauncher-Windows-MinGW-w64-Setup-12.0.77.exe](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Windows-MinGW-w64-Setup-12.0.77.exe) |
+| **Windows ARM64** | [CrismLauncher-Windows-MSVC-arm64-Portable-12.0.77.zip](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Windows-MSVC-arm64-Portable-12.0.77.zip)<br/>[CrismLauncher-Windows-MSVC-arm64-Setup-12.0.77.exe](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Windows-MSVC-arm64-Setup-12.0.77.exe) |
+| **macOS** | [CrismLauncher-macOS-12.0.77.dmg](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-macOS-12.0.77.dmg)<br/>[CrismLauncher-macOS-12.0.77.zip](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-macOS-12.0.77.zip) |
+| **Linux x86_64** | [CrismLauncher-Linux-Qt6-Portable-12.0.77.tar.gz](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Linux-Qt6-Portable-12.0.77.tar.gz)<br/>[CrismLauncher-Linux-x86_64.AppImage](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Linux-x86_64.AppImage) |
+| **Linux ARM64** | [CrismLauncher-Linux-aarch64-Qt6-Portable-12.0.77.tar.gz](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Linux-aarch64-Qt6-Portable-12.0.77.tar.gz)<br/>[CrismLauncher-Linux-aarch64.AppImage](https://github.com/coffeegrind123/CrismLauncher/releases/download/12.0.77/CrismLauncher-Linux-aarch64.AppImage) |
 
 ---
 
-*Last updated: 2026-11-29 15:14 UTC*
+*Last updated: 2026-11-30 18:13 UTC*
